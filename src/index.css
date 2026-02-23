@@ -1,0 +1,62 @@
+.weather-card {
+  max-width: 28rem;
+  padding: 2rem;
+  margin: 0 auto;
+  border-radius: 0.5rem;
+  background-color: #333;
+  color: #ffffff;
+  margin-top: 34px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.5);
+}
+
+.weather-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.weather-icon {
+  width: 6rem;
+  height: 6rem;
+  fill: #d97706;
+}
+
+.city-name {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-top: 0.5rem;
+}
+
+.temperature {
+  font-size: 6rem;
+  font-weight: bold;
+}
+
+.forecast {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 2rem;
+}
+
+.forecast-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.day {
+  text-transform: uppercase;
+  font-size: 0.875rem;
+}
+
+.weather-icon-small {
+  width: 2rem;
+  height: 2rem;
+  fill: currentColor;
+}
+
+.temp {
+  font-size: 0.875rem;
+}
