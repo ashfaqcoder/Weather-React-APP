@@ -15,12 +15,12 @@ function App() {
         const response = await fetch(`https://wttr.in/${city}?format=j1`);
         const data = await response.json();
         setWeather(data);
-        setSearchedCity(city); // Store the searched city
+        setSearchedCity(city);
         setShowCard(true);
-        setCity(''); // Clear the input after search
+        setCity('');
       } catch (error) {
         console.error('Error fetching weather:', error);
-        // Optionally, show an error message
+    
       } finally {
         setLoading(false);
       }
